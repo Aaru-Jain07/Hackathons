@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/hero.svg" alt="Hackathon board" width="100%"></p>
 
-One page that tells our team what to enter, what is due next and which finals clash. It has 48 hackathons: offline ones around Mumbai and Pune, big online ones, and a few worth travelling for.
+One page that tells our team what to enter, what is due next and which finals clash. It has 49 hackathons: offline ones around Mumbai and Pune, big online ones, and a few worth travelling for.
 
 ![The board](docs/board.png)
 
