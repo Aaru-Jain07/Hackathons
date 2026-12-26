@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Hackathon board. Next deadlines, clashes and finals for one team.">
+<style>text{font-family:Mukta,"Segoe UI",Arial,sans-serif;fill:#15140f}.b{font-weight:800}.r{animation:r .9s cubic-bezier(.2,.8,.2,1) both}.r2{animation-delay:.25s}.r3{animation-delay:.5s}@keyframes r{from{opacity:0;transform:translateY(16px)}}.t{animation:t 9s cubic-bezier(.45,0,.3,1) infinite}@keyframes t{0%{transform:translateX(-420px)}55%,70%{transform:translateX(560px)}100%{transform:translateX(1260px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1200" height="320" fill="#ffd21a"/>
+<g class="r"><text x="60" y="108" class="b" font-size="76">Hackathon board</text></g>
+<g class="r r2"><text x="62" y="152" font-size="27">Every deadline, clash and final for one team, Mumbai to Pune and online.</text></g>
+<g class="r r3" font-size="22"><path d="M60 182H1140" stroke="#15140f" stroke-width="4"/><text x="60" y="218" class="b">Live countdowns</text><text x="345" y="218" class="b">Clash warnings</text><text x="620" y="218" class="b">Shared checklists</text><text x="905" y="218" class="b">Team notes</text></g>
+<rect y="296" width="1200" height="24" fill="#15140f"/><path d="M0 290H1200" stroke="#15140f" stroke-width="3" stroke-dasharray="26 12"/>
+<g class="t"><rect y="242" width="120" height="42" rx="6" fill="#c4161c"/><rect x="128" y="242" width="120" height="42" rx="6" fill="#c4161c"/><path d="M256 242h92q32 8 40 42H256z" fill="#c4161c"/><g fill="#fff4c2"><path d="M12 250h28v15H12zM48 250h28v15H48zM84 250h26v15H84zM140 250h28v15h-28zM176 250h28v15h-28zM212 250h26v15h-26zM268 250h28v15h-28zM304 250h34q12 5 17 15h-51z"/></g><g fill="#15140f"><circle cx="26" cy="285" r="6"/><circle cx="94" cy="285" r="6"/><circle cx="154" cy="285" r="6"/><circle cx="222" cy="285" r="6"/><circle cx="282" cy="285" r="6"/><circle cx="356" cy="285" r="6"/></g></g>
+</svg>
