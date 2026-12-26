@@ -19,6 +19,11 @@ const call = async (method, { code = '', body, rev, ip = '1.1.1.1' } = {}) => {
 const C = 'नमस्ते team';
 
 test('off until the store and the code are set', async () => { assert.equal((await call('GET'))[1].state, 'off'); assert.equal((await call('PUT'))[0], 503); });
+test('names what is missing, and accepts prefixed names', async () => {
+  assert.deepEqual((await call('GET'))[1].missing, ['KV_REST_API_URL', 'KV_REST_API_TOKEN', 'TEAM_CODE']);
+  on(); process.env.STORAGE_KV_REST_API_URL = process.env.KV_REST_API_URL; delete process.env.KV_REST_API_URL;
+  assert.equal((await call('GET', { code: C }))[1].state, 'on'); delete process.env.STORAGE_KV_REST_API_URL;
+});
 test('nothing is readable or writable without the right code', async () => {
   on(); assert.equal((await call('GET'))[1].state, 'none');
   const [, bad] = await call('GET', { code: 'x' }); assert.equal(bad.state, 'bad'); assert.equal(bad.data, undefined);
