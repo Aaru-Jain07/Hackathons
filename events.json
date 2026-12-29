@@ -73,6 +73,40 @@
    "y": "Health, education, social impact and sustainability tracks. ₹20 lakh of the prize is only described as for best performing teams, so confirm it before you travel. Details come from Techsnap.",
    "u": "https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458",
    "added": "2026-12-29"
+  },
+  {
+   "id": "firstcheq",
+   "n": "FirstCheq Build with AI, IIT Bombay",
+   "c": "E-Cell, IIT Bombay, Powai, Mumbai",
+   "w": "near",
+   "dl": "2027-01-03T23:59",
+   "dt": "Register by",
+   "a": "2027-01-24",
+   "b": "2027-01-24",
+   "p": "₹3 lakh pool",
+   "pv": 300000,
+   "f": "Free",
+   "t": "1 to 4",
+   "y": "Startup-style: a working AI solution plus proof that people want it. Top 10 pitch live at IIT Bombay on 24 Jan, which clashes with Quasar and NIRMAAN. The prize figure comes from HackathonFinder.",
+   "u": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683",
+   "m": [
+    [
+     "Company details and 5 to 7 slide deck",
+     "2027-01-04",
+     "2027-01-07"
+    ],
+    [
+     "Round 1 submission",
+     "2027-01-10"
+    ]
+   ],
+   "k": [
+    "5 to 7 slide deck",
+    "2-minute working demo video",
+    "Notes from 5 or more user conversations",
+    "List of 10 matched investors or programmes"
+   ],
+   "added": "2026-12-29"
   }
  ],
  "updates": {}
