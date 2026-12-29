@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { inPage, merge, problem } from '../tools/add.mjs';
+const page = inPage(readFileSync(new URL('../index.html', import.meta.url), 'utf8')), now = '2026-12-29', empty = { checked: now, events: [], updates: {} };
+const ev = { id: 'demo-hack', n: 'Demo Hack 2027', c: 'Dadar, Mumbai', w: 'near', dl: '2027-01-20T23:59', dt: 'Register by', a: '2027-02-01', b: '2027-02-02', p: '₹1 lakh', pv: 100000, f: 'Free', t: '2 to 4', y: 'Test.', u: 'https://example.com/demo' };
+test('a good event is added once, with the day it was found', () => { const r = merge(empty, { events: [ev, { ...ev, id: 'other' }] }, page, now); assert.equal(r.added.length, 1); assert.equal(r.data.events[0].added, now); assert.match(r.refused[0], /already on the board/); });
+test('events already in the page are refused, by name or by link', () => { const o = page.find(e => e.id === 'loop'); assert.match(problem({ ...ev, n: 'LOOP 2.0 National Level Hackathon' }, page, now), /already/); assert.match(problem({ ...ev, u: o.u + '?ref=x' }, page, now), /already/); });
+test('bad events are refused', () => { for (const c of [{ dl: '2026-12-01T23:59' }, { dl: '2027-02-31T23:59' }, { dl: null }, { u: 'javascript:alert(1)' }, { w: 'mumbai' }, { b: null }, { a: '2027-02-03' }, { id: 'Bad Id' }, { y: 'x'.repeat(300) }, { pv: '1 lakh' }]) assert.ok(problem({ ...ev, ...c }, page, now), JSON.stringify(c)); });
+test('a changed deadline needs a reason, and finished events leave', () => { const d = { ...empty, events: [{ ...ev, id: 'old', dl: '2026-12-01T23:59', a: '2026-12-20', b: '2026-12-21' }] }; const r = merge(d, { updates: { loop: { dl: '2027-01-18T23:59', why: 'Extended, Unstop page' }, agri: { dl: '2027-01-07T23:59' }, nope: { dl: '2027-01-07T23:59', why: 'x' } } }, page, now); assert.equal(r.data.events.length, 0); assert.equal(r.data.updates.loop.dl, '2027-01-18T23:59'); assert.equal(r.refused.length, 2); });
+test('the saved file is valid', () => { const d = JSON.parse(readFileSync(new URL('../events.json', import.meta.url), 'utf8')); d.events.forEach((e, i) => assert.equal(problem(e, [...page, ...d.events.slice(0, i)], e.added), '', e.n)); });
