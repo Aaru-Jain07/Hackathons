@@ -1,5 +1,62 @@
 {
-  "checked": "2026-12-26",
-  "events": [],
-  "updates": {}
+ "checked": "2026-12-29",
+ "events": [
+  {
+   "id": "vishwanova",
+   "n": "VishwaNova 2.0",
+   "c": "MIT World Peace University, Kothrud, Pune",
+   "w": "near",
+   "dl": "2026-12-31T23:59",
+   "dt": "Register, pay and submit by",
+   "a": "2027-01-23",
+   "b": "2027-01-23",
+   "p": "₹3 lakh pool, ₹40,000 to each of two winners",
+   "pv": 300000,
+   "f": "₹200, then ₹800 if selected",
+   "t": "2 to 4",
+   "y": "You enter a project your team has already built. The official site says the final is 23 Jan, Techsnap says 30 Jan. 23 Jan clashes with Quasar and NIRMAAN.",
+   "u": "https://vishwanova.in/",
+   "m": [
+    [
+     "Finalists announced",
+     "2027-01-05"
+    ]
+   ],
+   "k": [
+    "Presentation (PPT or PDF)",
+    "3 to 5 minute video of the working prototype",
+    "Google Drive folder open to anyone with the link",
+    "₹200 payment approved",
+    "College ID for every member"
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "hack2027",
+   "n": "HACK 2027, SIMATS",
+   "c": "SIMATS Engineering, Chennai",
+   "w": "far",
+   "dl": "2027-01-20T00:00",
+   "dt": "Idea PPT by",
+   "a": "2027-02-18",
+   "b": "2027-02-19",
+   "p": "₹2 lakh pool, first prize ₹10,000 cash",
+   "pv": 200000,
+   "f": "Free, then ₹199 each if selected",
+   "t": "3 to 4",
+   "y": "Idea deck on Devfolio first, then a 24-hour final. The cash part is small. Listings give different closing times on 20 Jan, so submit by the 19th.",
+   "u": "https://hack2027.in/",
+   "m": [
+    [
+     "Shortlist announced",
+     "2027-01-25"
+    ]
+   ],
+   "k": [
+    "Idea PPT on Devfolio"
+   ],
+   "added": "2026-12-29"
+  }
+ ],
+ "updates": {}
 }
