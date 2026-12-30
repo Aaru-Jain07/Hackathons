@@ -1,117 +1,136 @@
 {
-  "checked": "2026-12-29",
-  "events": [
-    {
-      "id": "vishwanova",
-      "n": "VishwaNova 2.0",
-      "c": "MIT World Peace University, Kothrud, Pune",
-      "w": "near",
-      "dl": "2026-12-31T23:59",
-      "dt": "Register, pay and submit by",
-      "a": "2027-01-23",
-      "b": "2027-01-23",
-      "p": "₹3 lakh pool, ₹40,000 to each of two winners",
-      "pv": 300000,
-      "f": "₹200, then ₹800 if selected",
-      "t": "2 to 4",
-      "y": "You enter a project your team has already built. The official site says the final is 23 Jan, Techsnap says 30 Jan. 23 Jan clashes with Quasar and NIRMAAN.",
-      "u": "https://vishwanova.in/",
-      "m": [
-        [
-          "Finalists announced",
-          "2027-01-05"
-        ]
-      ],
-      "k": [
-        "Presentation (PPT or PDF)",
-        "3 to 5 minute video of the working prototype",
-        "Google Drive folder open to anyone with the link",
-        "₹200 payment approved",
-        "College ID for every member"
-      ],
-      "added": "2026-12-29"
-    },
-    {
-      "id": "hack2027",
-      "n": "HACK 2027, SIMATS",
-      "c": "SIMATS Engineering, Chennai",
-      "w": "far",
-      "dl": "2027-01-20T00:00",
-      "dt": "Idea PPT by",
-      "a": "2027-02-18",
-      "b": "2027-02-19",
-      "p": "₹2 lakh pool, first prize ₹10,000 cash",
-      "pv": 200000,
-      "f": "Free, then ₹199 each if selected",
-      "t": "3 to 4",
-      "y": "Idea deck on Devfolio first, then a 24-hour final. The cash part is small. Listings give different closing times on 20 Jan, so submit by the 19th.",
-      "u": "https://hack2027.in/",
-      "m": [
-        [
-          "Shortlist announced",
-          "2027-01-25"
-        ]
-      ],
-      "k": [
-        "Idea PPT on Devfolio"
-      ],
-      "added": "2026-12-29"
-    },
-    {
-      "id": "aakam",
-      "n": "Easwari AAKAM Hackfest '27",
-      "c": "SRM Easwari Engineering College, Chennai",
-      "w": "far",
-      "dl": "2027-01-10T23:59",
-      "dt": "Register and send idea by",
-      "a": "2027-01-20",
-      "b": "2027-01-21",
-      "p": "Listed as ₹20.3 lakh, check what is cash",
-      "pv": 0,
-      "f": "Free",
-      "t": "2 to 4",
-      "y": "Health, education, social impact and sustainability tracks. ₹20 lakh of the prize is only described as for best performing teams, so confirm it before you travel. Details come from Techsnap.",
-      "u": "https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458",
-      "added": "2026-12-29"
-    },
-    {
-      "id": "firstcheq",
-      "n": "FirstCheq Build with AI, IIT Bombay",
-      "c": "E-Cell, IIT Bombay, Powai, Mumbai",
-      "w": "near",
-      "dl": "2027-01-03T23:59",
-      "dt": "Register by",
-      "a": "2027-01-24",
-      "b": "2027-01-24",
-      "p": "₹3 lakh cash, ₹1 lakh to the winner",
-      "pv": 300000,
-      "f": "Free",
-      "t": "1 to 4",
-      "y": "Every member must be 18 or older. A working AI solution plus true proof that people want it; AI tools are allowed. Finale on 24 Jan clashes with Quasar and NIRMAAN.",
-      "u": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683",
-      "m": [
-        [
-          "Company details and 5 to 7 slide deck",
-          "2027-01-04",
-          "2027-01-07"
-        ],
-        [
-          "Round 1 submission",
-          "2027-01-10"
-        ],
-        [
-          "Top 10 announced",
-          "2027-01-14"
-        ]
-      ],
-      "k": [
-        "5 to 7 slide deck",
-        "2-minute working demo video",
-        "Notes from 5 or more user conversations",
-        "List of 10 matched investors or programmes"
-      ],
-      "added": "2026-12-29"
-    }
-  ],
-  "updates": {}
+ "checked": "2026-12-30",
+ "events": [
+  {
+   "id": "vishwanova",
+   "n": "VishwaNova 2.0",
+   "c": "MIT World Peace University, Kothrud, Pune",
+   "w": "near",
+   "dl": "2026-12-31T23:59",
+   "dt": "Register, pay and submit by",
+   "a": "2027-01-23",
+   "b": "2027-01-23",
+   "p": "₹3 lakh pool, ₹40,000 to each of two winners",
+   "pv": 300000,
+   "f": "₹200, then ₹800 if selected",
+   "t": "2 to 4",
+   "y": "You enter a project your team has already built. The official site says the final is 23 Jan, Techsnap says 30 Jan. 23 Jan clashes with Quasar and NIRMAAN.",
+   "u": "https://vishwanova.in/",
+   "m": [
+    [
+     "Finalists announced",
+     "2027-01-05"
+    ]
+   ],
+   "k": [
+    "Presentation (PPT or PDF)",
+    "3 to 5 minute video of the working prototype",
+    "Google Drive folder open to anyone with the link",
+    "₹200 payment approved",
+    "College ID for every member"
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "hack2027",
+   "n": "HACK 2027, SIMATS",
+   "c": "SIMATS Engineering, Chennai",
+   "w": "far",
+   "dl": "2027-01-20T00:00",
+   "dt": "Idea PPT by",
+   "a": "2027-02-18",
+   "b": "2027-02-19",
+   "p": "₹2 lakh pool, first prize ₹10,000 cash",
+   "pv": 200000,
+   "f": "Free, then ₹199 each if selected",
+   "t": "3 to 4",
+   "y": "Idea deck on Devfolio first, then a 24-hour final. The cash part is small. Listings give different closing times on 20 Jan, so submit by the 19th.",
+   "u": "https://hack2027.in/",
+   "m": [
+    [
+     "Shortlist announced",
+     "2027-01-25"
+    ]
+   ],
+   "k": [
+    "Idea PPT on Devfolio"
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aakam",
+   "n": "Easwari AAKAM Hackfest '27",
+   "c": "SRM Easwari Engineering College, Chennai",
+   "w": "far",
+   "dl": "2027-01-10T23:59",
+   "dt": "Register and send idea by",
+   "a": "2027-01-20",
+   "b": "2027-01-21",
+   "p": "Listed as ₹20.3 lakh, check what is cash",
+   "pv": 0,
+   "f": "Free",
+   "t": "2 to 4",
+   "y": "Health, education, social impact and sustainability tracks. ₹20 lakh of the prize is only described as for best performing teams, so confirm it before you travel. Details come from Techsnap.",
+   "u": "https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "firstcheq",
+   "n": "FirstCheq Build with AI, IIT Bombay",
+   "c": "E-Cell, IIT Bombay, Powai, Mumbai",
+   "w": "near",
+   "dl": "2027-01-03T23:59",
+   "dt": "Register by",
+   "a": "2027-01-24",
+   "b": "2027-01-24",
+   "p": "₹3 lakh cash, ₹1 lakh to the winner",
+   "pv": 300000,
+   "f": "Free",
+   "t": "1 to 4",
+   "y": "Every member must be 18 or older. A working AI solution plus true proof that people want it; AI tools are allowed. Finale on 24 Jan clashes with Quasar and NIRMAAN.",
+   "u": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683",
+   "m": [
+    [
+     "Company details and 5 to 7 slide deck",
+     "2027-01-04",
+     "2027-01-07"
+    ],
+    [
+     "Round 1 submission",
+     "2027-01-10"
+    ],
+    [
+     "Top 10 announced",
+     "2027-01-14"
+    ]
+   ],
+   "k": [
+    "5 to 7 slide deck",
+    "2-minute working demo video",
+    "Notes from 5 or more user conversations",
+    "List of 10 matched investors or programmes"
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "hacksync",
+   "n": "HackSync 2027",
+   "c": "Thadomal Shahani Engineering College, Bandra, Mumbai",
+   "w": "near",
+   "dl": "2027-01-15T23:59",
+   "dt": "Register by",
+   "p": "Not listed",
+   "pv": 0,
+   "f": "Listed as free, check event page",
+   "t": "2 to 4",
+   "y": "24-hour hackathon at TSEC. Final dates and prizes are not published yet. Details come from Techsnap, which gives 15 Jan but no closing time, so register by the 14th.",
+   "u": "https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209",
+   "added": "2026-12-30"
+  }
+ ],
+ "updates": {
+  "ignisia": {
+   "f": "₹699, check which round it covers"
+  }
+ }
 }
