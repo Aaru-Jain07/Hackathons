@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "events": [
   {
    "id": "vishwanova",
@@ -126,11 +126,61 @@
    "y": "24-hour hackathon at TSEC. Final dates and prizes are not published yet. Details come from Techsnap, which gives 15 Jan but no closing time, so register by the 14th.",
    "u": "https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209",
    "added": "2026-12-30"
+  },
+  {
+   "id": "makeathon9",
+   "n": "Makeathon 9.0",
+   "c": "Thapar Institute, Patiala, Punjab",
+   "w": "far",
+   "dl": "2027-01-05T23:59",
+   "dt": "Register on Devfolio by",
+   "a": "2027-01-30",
+   "b": "2027-01-31",
+   "p": "₹1.28 lakh cash, ₹50,000 to the winner",
+   "pv": 128000,
+   "f": "Free",
+   "t": "2 to 4",
+   "y": "24-hour student hackathon, no earlier projects or code allowed. The 5 Jan deadline is from Brabble, not the official page, so check Devfolio. Clashes with NMIMS Nirmaan.",
+   "u": "https://makeathon9.mlsctiet.com/",
+   "k": [
+    "College ID for every member"
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "id": "agenticweb",
+   "n": "Cognizant Open Agentic Web Challenge",
+   "c": "Online, on Devpost",
+   "w": "online",
+   "dl": "2027-01-11T21:30",
+   "dt": "Submit project by",
+   "p": "$10,000 cash, $5,000 to the winner",
+   "pv": 950000,
+   "f": "Free",
+   "t": "Solo or team, no limit listed",
+   "y": "Build an open-source website that AI agents can use, following the organisers' spec. Every member must be 18 or older. Rules on AI tools and earlier projects are not listed.",
+   "u": "https://internshala.com/competitions/open-agentic-web-challenge",
+   "m": [
+    [
+     "Winners announced",
+     "2027-01-19"
+    ]
+   ],
+   "k": [
+    "Public website that follows the spec",
+    "Project description",
+    "Screenshots",
+    "Demo video under 2 minutes on YouTube"
+   ],
+   "added": "2026-12-31"
   }
  ],
  "updates": {
   "ignisia": {
    "f": "₹699, check which round it covers"
+  },
+  "united": {
+   "dl": "2027-01-10T22:30"
   }
  }
 }
