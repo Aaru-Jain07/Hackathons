@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-02",
  "events": [
   {
    "id": "vishwanova",
@@ -80,7 +80,7 @@
    "c": "E-Cell, IIT Bombay, Powai, Mumbai",
    "w": "near",
    "dl": "2027-01-03T23:59",
-   "dt": "Register by",
+   "dt": "Register by (Brabble says 9 Jan)",
    "a": "2027-01-24",
    "b": "2027-01-24",
    "p": "₹3 lakh cash, ₹1 lakh to the winner",
@@ -173,14 +173,81 @@
     "Demo video under 2 minutes on YouTube"
    ],
    "added": "2026-12-31"
+  },
+  {
+   "id": "techacks5",
+   "n": "TecHacks 5.0",
+   "c": "Chitkara University, Rajpura, Punjab",
+   "w": "far",
+   "dl": "2027-01-10T23:59",
+   "dt": "Register on Devfolio by",
+   "a": "2027-01-15",
+   "b": "2027-01-16",
+   "p": "Prizes worth ₹6 lakh, check what is cash",
+   "pv": 600000,
+   "f": "Free",
+   "t": "2 to 4",
+   "y": "24-hour in-person hackathon with no online round; every member must be 18 or older. The page gives 10 Jan but no closing time, so register by the 9th. Clashes with CodeBuild.",
+   "u": "https://techacks05.devfolio.co/",
+   "added": "2027-01-02"
+  },
+  {
+   "id": "zenith-ait",
+   "n": "Zenith, AIT Pune",
+   "c": "Army Institute of Technology, Pune (hybrid)",
+   "w": "near",
+   "dl": "2027-01-13T00:00",
+   "dt": "Register by",
+   "a": "2027-02-28",
+   "b": "2027-02-28",
+   "p": "Not listed",
+   "pv": 0,
+   "f": "Free",
+   "t": "2 to 4",
+   "y": "AI and ML hackathon for students, in person or online. Closes as 12 Jan ends. Details come only from HackathonFinder, so check Unstop. Same weekend as Hack On-Line and RedBrick.",
+   "u": "https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076",
+   "added": "2027-01-02"
+  },
+  {
+   "id": "anvay",
+   "n": "ANVAY: Ignite the Impossible",
+   "c": "PCCOE&R, Ravet, Pune",
+   "w": "near",
+   "dl": "2027-01-20T00:00",
+   "dt": "Register by",
+   "a": "2027-02-05",
+   "b": "2027-02-05",
+   "p": "₹15,000, ₹7,000 to the winner",
+   "pv": 15000,
+   "f": "₹100",
+   "t": "3 to 4",
+   "y": "Small in-person student hackathon, the day before Mumbai Builds and HackTU. Closes as 19 Jan ends. Details come only from HackathonFinder, so check Unstop before paying.",
+   "u": "https://unstop.com/hackathons/anvay-ignite-the-impossible-pimpri-chinchwad-college-of-engineering-research-pccoe-r-pimpri-chinchwad-pune-1892393",
+   "added": "2027-01-02"
   }
  ],
  "updates": {
   "ignisia": {
-   "f": "₹699, check which round it covers"
+   "f": "₹699, check which round it covers",
+   "dt": "Register by (two listings say 6 Jan)"
   },
   "united": {
    "dl": "2027-01-10T22:30"
+  },
+  "agri": {
+   "dl": "2027-01-07T23:59",
+   "dt": "Register by, says Brabble"
+  },
+  "we4tech": {
+   "dl": "2027-01-10T23:59",
+   "dt": "Register by, says Brabble",
+   "f": "Listed as free, check event page"
+  },
+  "innerve": {
+   "dt": "Idea due (two listings say 2 Jan)"
+  },
+  "gcp": {
+   "dt": "Register by (Techsnap says 8 Jan)"
   }
  }
 }
